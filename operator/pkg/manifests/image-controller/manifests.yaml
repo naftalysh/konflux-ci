@@ -1311,7 +1311,7 @@ spec:
         - --health-probe-bind-address=:8081
         command:
         - /manager
-        image: quay.io/konflux-ci/image-controller:80258dd0d379e527f1b14b59c582584181798fa4
+        image: quay.io/konflux-ci/image-controller:6171b3e24c729b9765da23903d6fceb9385d3551
         livenessProbe:
           httpGet:
             path: /healthz
