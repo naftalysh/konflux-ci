@@ -209,6 +209,14 @@ rules:
   - update
   - watch
 - apiGroups:
+  - konflux-ci.dev
+  resources:
+  - nudgeconfigs
+  verbs:
+  - get
+  - list
+  - watch
+- apiGroups:
   - pipelinesascode.tekton.dev
   resources:
   - repositories
@@ -451,7 +459,7 @@ spec:
         - -webhook-config-path=/mnt/webhook-config.json
         command:
         - /manager
-        image: quay.io/konflux-ci/build-service:bb627deb700f938787664499f652c0533b044bf4
+        image: quay.io/konflux-ci/build-service:bbb1e39fceb8848cae752c10f005c2bcd7e2b837
         livenessProbe:
           httpGet:
             path: /healthz
